@@ -5,7 +5,7 @@
   ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=23&duration=2500&pause=900&color=001233&center=true&vCenter=true&width=790&height=100&lines=Analista+de+neg%C3%B3cios+%7C+Business+Analyst;Product+Management+%7C+Produtos+de+IA;Desenvolvedor+Full+Stack;AI+Builder+em+forma%C3%A7%C3%A3o)
 
   <p align="center">
-    <a href="https://www.linkedin.com/in/tech-gabriel" target="_blank">
+    <a href="https://www.linkedin.com/in/gabdepaula/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
     <a href="mailto:tech.gabriel@outlook.com.br" target="_blank">

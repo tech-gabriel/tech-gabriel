@@ -2,14 +2,11 @@
 
 <div align="center">
   
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=23&duration=2500&pause=900&color=001233&center=true&vCenter=true&width=790&height=100&lines=Analista+de+neg%C3%B3cios+%7C+Business+Analyst;Gerente+de+projetos+%7C+Project+Manager;Desenvolvedor+Full+Stack;Da+programa%C3%A7%C3%A3o+a+gest%C3%A3o+de+projetos%3A+construindo+o+futuro+digital.)
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=23&duration=2500&pause=900&color=001233&center=true&vCenter=true&width=790&height=100&lines=Analista+de+neg%C3%B3cios+%7C+Business+Analyst;Product+Management+%7C+Produtos+de+IA;Desenvolvedor+Full+Stack;AI+Builder+em+forma%C3%A7%C3%A3o)
 
   <p align="center">
     <a href="https://www.linkedin.com/in/tech-gabriel" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://gabrielleite.netlify.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Portfolio"/>
     </a>
     <a href="mailto:tech.gabriel@outlook.com.br" target="_blank">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
@@ -23,13 +20,18 @@
 
 Sou **Business Analyst** na **Diebold Nixdorf** com formação em **Tecnologia da Informação pela UFMS** e sólida experiência em desenvolvimento. Atuo na interseção entre negócio e tecnologia, transformando dados em insights acionáveis e requisitos em soluções efetivas.
 
-Minha trajetória como desenvolvedor me dá uma visão única para análise de sistemas, permitindo não apenas entender as necessidades do negócio, mas também avaliar viabilidade técnica e propor soluções otimizadas. **Estou em transição de carreira focado em Gestão de Projetos e Product Management.**
+Minha experiência como desenvolvedor me ajuda a conectar necessidades de negócio, viabilidade técnica e entrega. Trabalho com levantamento de requisitos, modelagem de processos e análise de dados em parceria com equipes de tecnologia.
 
 * 💼 **Atualmente:** Business Analyst na **Diebold Nixdorf**
-* 🎯 **Próximos Passos:** Gerente de Projetos | Product Owner (PO) | Product Manager (PM)
 * 📊 **Especialidades:** Análise de negócios, Levantamento de requisitos, Análise de dados, Metodologias ágeis, Governança de TI
 * 💻 **Background Técnico:** Full Stack Development, Mobile, Database
 * 🎓 **Formação:** Tecnologia da Informação - UFMS (Universidade Federal de Mato Grosso do Sul)
+
+---
+
+## 🎯 Próximos passos
+
+Estou cursando **Product Management** e quero atuar como **AI Product Manager** e **AI Builder**. Quero aplicar minha experiência em análise de negócios e desenvolvimento para descobrir problemas que valem a pena resolver, construir protótipos com IA e avaliar se eles ajudam quem vai usar o produto.
 
 ---
 
@@ -65,8 +67,8 @@ mindmap
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| **Fechô** | Organiza faturas, gastos próprios e reembolsos de quem usa o seu cartão. Funciona localmente no Windows. | Tauri, React, TypeScript, Rust e SQLite |
-| **Pulsar** | Acompanha condições climáticas em São Paulo com mapa interativo, alertas e indicador de perigo por subprefeitura. | ASP.NET Core, PostgreSQL, React e MapLibre |
+| **[Fechô](https://fecho-app.netlify.app/)** | Organiza faturas, gastos próprios e reembolsos de quem usa o seu cartão. Funciona localmente no Windows. | Tauri, React, TypeScript, Rust e SQLite |
+| **[Pulsar](https://app-pulsar.com.br/)** | Acompanha condições climáticas em São Paulo com mapa interativo, alertas e indicador de perigo por subprefeitura. | ASP.NET Core, PostgreSQL, React e MapLibre |
 | **Prumo** | Registra horas e estima o faturamento mensal de prestadores de serviço MEI. | Python |
 
 -----

@@ -69,6 +69,7 @@ mindmap
 | --- | --- | --- |
 | **[Fechô](https://fecho-app.netlify.app/)** | Organiza faturas, gastos próprios e reembolsos de quem usa o seu cartão. Funciona localmente no Windows. | Tauri, React, TypeScript, Rust e SQLite |
 | **[Pulsar](https://app-pulsar.com.br/)** | Acompanha condições climáticas em São Paulo com mapa interativo, alertas e indicador de perigo por subprefeitura. | ASP.NET Core, PostgreSQL, React e MapLibre |
+| **[Uptrend — Viral Moments](https://uptrendviralmoment.netlify.app/)** | Analisa a transcrição de um vídeo para sugerir um trecho e gerar um link para o clipe. | JavaScript, Cloudinary, Gemini e Netlify Functions |
 | **Prumo** | Registra horas e estima o faturamento mensal de prestadores de serviço MEI. | Python |
 
 -----

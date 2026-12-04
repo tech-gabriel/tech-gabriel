@@ -1,8 +1,8 @@
-# 👋 Olá! Bem-vindo ao meu GitHub
+# 👋 Olá, sou Gabriel de Paula
 
 <div align="center">
   
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=23&duration=2500&pause=900&color=001233&center=true&vCenter=true&width=790&height=100&lines=Analista+de+neg%C3%B3cios+%7C+Business+Analyst;Product+Management+%7C+Produtos+de+IA;Desenvolvedor+Full+Stack;AI+Builder+em+forma%C3%A7%C3%A3o)
+  ![Análise de negócios, desenvolvimento full stack e produtos de IA](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=23&duration=2500&pause=900&color=4F8DDA&center=true&vCenter=true&width=790&height=100&lines=Analista+de+neg%C3%B3cios+%7C+Business+Analyst;Product+Management+%7C+Produtos+de+IA;Desenvolvedor+Full+Stack;AI+Builder+em+forma%C3%A7%C3%A3o)
 
   <p align="center">
     <a href="https://www.linkedin.com/in/gabdepaula/" target="_blank">
@@ -18,9 +18,7 @@
 
 ## 🧑🏻‍💻 Sobre mim
 
-Sou **Business Analyst** na **Diebold Nixdorf** com formação em **Tecnologia da Informação pela UFMS** e sólida experiência em desenvolvimento. Atuo na interseção entre negócio e tecnologia, transformando dados em insights acionáveis e requisitos em soluções efetivas.
-
-Minha experiência como desenvolvedor me ajuda a conectar necessidades de negócio, viabilidade técnica e entrega. Trabalho com levantamento de requisitos, modelagem de processos e análise de dados em parceria com equipes de tecnologia.
+Sou **analista de negócios na Diebold Nixdorf**, com formação em **Tecnologia da Informação pela UFMS** e experiência em desenvolvimento full stack. Trabalho com levantamento de requisitos, modelagem de processos e análise de dados para orientar decisões e entregas com equipes de tecnologia.
 
 * 💼 **Atualmente:** Business Analyst na **Diebold Nixdorf**
 * 📊 **Especialidades:** Análise de negócios, Levantamento de requisitos, Análise de dados, Metodologias ágeis, Governança de TI
@@ -28,6 +26,17 @@ Minha experiência como desenvolvedor me ajuda a conectar necessidades de negóc
 * 🎓 **Formação:** Tecnologia da Informação - UFMS (Universidade Federal de Mato Grosso do Sul)
 
 ---
+
+## Projetos em destaque
+
+| Projeto | O que faz | Tecnologias |
+| --- | --- | --- |
+| **[Fechô](https://fecho-app.netlify.app/)** | Separa seus gastos dos reembolsos de quem usa o seu cartão. App offline para Windows. | Tauri, React, TypeScript, Rust e SQLite |
+| **[Pulsar](https://app-pulsar.com.br/)** | Mostra riscos climáticos em São Paulo com mapa interativo e alertas por região. | ASP.NET Core, PostgreSQL, React e MapLibre |
+| **[Uptrend — Viral Moments](https://uptrendviralmoment.netlify.app/)** | Usa a transcrição de um vídeo para sugerir um corte e gerar o link do clipe. | JavaScript, Cloudinary, Gemini e Netlify Functions |
+| **Prumo** | Registra horas e estima o faturamento mensal de prestadores de serviço MEI. | Python |
+
+-----
 
 ## 🎯 Próximos passos
 
@@ -60,17 +69,6 @@ mindmap
 ```
 
 </div>
-
------
-
-## Projetos em destaque
-
-| Projeto | O que faz | Tecnologias |
-| --- | --- | --- |
-| **[Fechô](https://fecho-app.netlify.app/)** | Organiza faturas, gastos próprios e reembolsos de quem usa o seu cartão. Funciona localmente no Windows. | Tauri, React, TypeScript, Rust e SQLite |
-| **[Pulsar](https://app-pulsar.com.br/)** | Acompanha condições climáticas em São Paulo com mapa interativo, alertas e indicador de perigo por subprefeitura. | ASP.NET Core, PostgreSQL, React e MapLibre |
-| **[Uptrend — Viral Moments](https://uptrendviralmoment.netlify.app/)** | Analisa a transcrição de um vídeo para sugerir um trecho e gerar um link para o clipe. | JavaScript, Cloudinary, Gemini e Netlify Functions |
-| **Prumo** | Registra horas e estima o faturamento mensal de prestadores de serviço MEI. | Python |
 
 -----
 
